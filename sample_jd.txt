@@ -1,0 +1,18 @@
+Data / ML Engineer Intern - Gaming Analytics
+
+About the role
+Join our data platform team to build pipelines and models that power player analytics.
+
+Requirements
+- Strong Python and SQL
+- Experience building ETL pipelines
+- Familiarity with PostgreSQL or another relational database
+- Machine learning fundamentals (scikit-learn or PyTorch)
+- Working knowledge of Docker and Git
+- Experience with Apache Airflow for orchestration
+- Basic knowledge of Kubernetes
+
+Nice to have
+- Apache Spark
+- AWS
+- FastAPI

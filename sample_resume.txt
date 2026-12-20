@@ -1,0 +1,14 @@
+Mikasa Demo
+Final-year B.Tech Computer Science (AI/ML)
+
+Skills
+Python, SQL, PostgreSQL, Pandas, scikit-learn, PyTorch, Git, Docker, Streamlit, Flask
+
+Projects
+Gaming Analytics Data Warehouse: Built an ETL pipeline in Python and SQLAlchemy that loads match data into MySQL and serves Power BI dashboards. Designed star-schema tables and incremental loads.
+FIFA World Cup 2026 Predictor: Trained gradient boosting and logistic regression models with scikit-learn, exposed predictions through a Flask API and a Streamlit frontend.
+Analytics Agent: Python system that watches Excel files, cleans data with Pandas, detects anomalies and sends email alerts.
+
+Experience
+Used Git daily for feature branches and pull requests across three team projects.
+Containerised the Flask API with Docker for deployment.
